@@ -47,6 +47,10 @@ refuerza que las relaciones también pertenezcan al mismo usuario.
 
 **Revisa cada SQL antes de aplicarlo** en el SQL Editor de Supabase.
 
+La entrada de entrenamientos de FitTrack (migraciones 15 y 18) tiene una prueba
+en un Postgres desechable: `supabase/tests/run-fittrack-test.sh` (necesita los
+binarios de Postgres y un usuario que no sea root).
+
 ## Tests autenticados
 
 Copia `.env.test.example` a `.env.test` y usa un proyecto y una cuenta dedicados
